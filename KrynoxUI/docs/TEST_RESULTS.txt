@@ -1,0 +1,18 @@
+0.19.0-rc.2 current test results
+
+PASS Lua 5.4 compatibility compile: KrynoxUI.lua
+PASS Lua 5.4 compatibility compile: KrynoxUI_Demo.lua
+PASS Lua 5.4 compatibility compile: KrynoxUI_Starter.lua
+PASS RC2 live columns and section move
+PASS RC2 disabled slider and keyboard-safe state
+PASS RC2 stepper endpoints and click
+PASS RC2 dynamic disabled dropdown values
+PASS RC2 hidden control excluded from global search
+PASS RC2 status notification generation and cleanup
+PASS 6 additional RC2 regression groups
+PASS logic mock: gallery mount, tabs, toggle, slider, dropdown, segmented, collapse, resize reflow, theme, visibility and destroy
+
+PASS structural block balance: 44 Lua/Luau files
+PASS bundle/source/model synchronization
+PASS previous named API declaration retention (see release manifest)
+NOT RUN native Luau, Lune, Roblox rendering or Potassium
