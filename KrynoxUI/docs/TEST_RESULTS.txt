@@ -1,0 +1,24 @@
+17 source units · 8131 lines · SHA256 33b6c0ebda59502494ae0ab31e9fa0d5f94327ce1032c4c210d197c399ef4176
+PASS static block balance: 44 Lua/Luau files
+PASS bundle/source/model synchronization
+PASS version, API wiring, and duplicate named method checks
+NOTE This is a structural check, not a Luau parser, analyzer, or runtime test.
+PASS Lua 5.4 compatibility compile: KrynoxUI.lua
+PASS Lua 5.4 compatibility compile: KrynoxUI_Demo.lua
+PASS Lua 5.4 compatibility compile: KrynoxUI_Starter.lua
+PASS RC3 live columns and section move
+PASS RC3 disabled slider and keyboard-safe state
+PASS RC3 stepper endpoints and click
+PASS RC3 dynamic disabled dropdown values
+PASS RC3 hidden control excluded from global search
+PASS RC3 status notification generation and cleanup
+PASS RC3 brand asset fallback and update
+PASS RC5 integrated mouse drag, click, activation suppression and position memory
+PASS RC5 integrated touch isolation, clamping and viewport position recovery
+PASS RC5 integrated focus loss and programmatic restore cancellation
+PASS RC5 integrated logo sync, fallback and gamepad restore
+PASS RC5 integrated destruction and late input
+PASS RC5 integrated drag opt-out and size normalization
+PASS 7 additional RC3 regression groups
+PASS logic mock: gallery mount, tabs, toggle, slider, dropdown, segmented, collapse, resize reflow, theme, visibility and destroy
+Native Luau compiler / analyzer / Lune / Roblox rendering and device tests: NOT RUN

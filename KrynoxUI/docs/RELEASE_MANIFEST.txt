@@ -1,0 +1,5 @@
+Krynox UI 0.19.0-rc.5
+17 source units · 8131 lines · SHA256 33b6c0ebda59502494ae0ab31e9fa0d5f94327ce1032c4c210d197c399ef4176
+Original named API declarations retained: 118/118; total: 118
+Canonical distribution: dist/KrynoxUI.lua
+Current audit: RC5_AUDIT.md
