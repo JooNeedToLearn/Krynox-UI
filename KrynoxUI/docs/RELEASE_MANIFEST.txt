@@ -1,9 +1,0 @@
-KrynoxUI 0.18.1-rc.1
-
-17 source units · 7692 lines · SHA256 a717b7bdbb3285bba8f9347a8e42e879041a555e2035281013d468f074933b89
-
-Canonical artifact: dist/KrynoxUI.lua
-Source-identical: src/KrynoxUI.lua and dist/KrynoxUI.rbxmx ModuleScript.Source
-GitHub repository path: KrynoxUI/dist/KrynoxUI.lua
-
-Static audit PASS; native Luau and live runtime NOT TESTED.
