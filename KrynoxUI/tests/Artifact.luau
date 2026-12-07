@@ -1,0 +1,6 @@
+local rb = require("@lune/roblox")
+local fs = require("@lune/fs")
+local result = rb.deserializeModel(fs.readFile("dist/KrynoxUI.rbxmx"))
+assert(#result == 1 and result[1]:IsA("ModuleScript") and result[1].Name == "KrynoxUI")
+assert(result[1].Source == fs.readFile("dist/KrynoxUI.lua"))
+print("PASS · native model decoding and ModuleScript.Source equality")

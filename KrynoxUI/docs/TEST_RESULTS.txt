@@ -1,0 +1,17 @@
+PASS Lua 5.4 compatibility compile: KrynoxUI.lua
+PASS Lua 5.4 compatibility compile: KrynoxUI_Demo.lua
+PASS Lua 5.4 compatibility compile: KrynoxUI_Starter.lua
+PASS RC3 live columns and section move
+PASS RC3 disabled slider and keyboard-safe state
+PASS RC3 stepper endpoints and click
+PASS RC3 dynamic disabled dropdown values
+PASS RC3 hidden control excluded from global search
+PASS RC3 status notification generation and cleanup
+PASS RC3 brand asset fallback and update
+PASS 7 additional RC3 regression groups
+PASS logic mock: gallery mount, tabs, toggle, slider, dropdown, segmented, collapse, resize reflow, theme, visibility and destroy
+PASS hub UI-only startup and layout reset rc.2
+PASS hub UI-only startup and layout reset rc.3
+PASS full hub static block balance
+PASS backend comparison (visible strings excepted)
+Native Luau / Roblox / Potassium: NOT RUN
