@@ -25,8 +25,7 @@ Left:AddButton({Title="Apply", Primary=true, Callback=function() Window:SetStatu
 - `Section:AddButton({Title=..., Primary=true})` adds the solid accent style. `Tab:AddSection({Icon="sliders"})` accepts named image icons; known tab icons use reference asset IDs and unsupported names retain glyph fallback where available. The `KrynoxUI.Icons` glyph API remains unchanged.
 - Compact core widgets are redesigned; advanced widgets retain their existing implementations and inherit theme/base component styling.
 
-## Repository
-Upload the `KrynoxUI/` directory to the existing repository root. `dist/KrynoxUI.lua`, `src/KrynoxUI.lua`, and the ModuleScript source are generated from `src/parts/` with `python build/build.py`. The existing raw URL remains unchanged after commit.
+
 
 See `docs/RC2_AUDIT.md` for current findings, gaps and testing limitations. Historical V8 integration details remain in `docs/OBSIDIAN_V8_AUDIT.md`.
 
